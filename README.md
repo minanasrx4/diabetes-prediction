@@ -96,4 +96,4 @@ LICENSE
 
 ## License
 
-The project code license is pending selection. See [LICENSE](LICENSE). The dataset has its own license.
+The project code is licensed under the [MIT License](LICENSE). The dataset is separately listed under CC0.
