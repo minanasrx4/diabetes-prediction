@@ -1,5 +1,7 @@
 # Diabetes Prediction from Health Indicators
 
+![Diabetes Risk Prediction System poster](assets/project-poster.png)
+
 This project compares three supervised classifiers for predicting the binary diabetes indicator in the 2015 BRFSS-derived dataset. The Colab notebook covers exploratory analysis, cleaning, model training, evaluation, feature importance, and model export.
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/minanasrx4/diabetes-prediction/blob/main/notebooks/Diabetes_Prediction.ipynb)
